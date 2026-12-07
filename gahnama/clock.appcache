@@ -1,9 +1,10 @@
 CACHE MANIFEST
-# gahnama-legacy-github-v1
+# gahnama-legacy-github-v1.1
 CACHE:
 ./
 index.html
 clock.js
 icon-180.png
+NotoNastaliqUrdu-Regular.ttf
 NETWORK:
 *
