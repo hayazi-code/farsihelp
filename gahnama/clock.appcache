@@ -1,0 +1,9 @@
+CACHE MANIFEST
+# gahnama-legacy-github-v1
+CACHE:
+./
+index.html
+clock.js
+icon-180.png
+NETWORK:
+*
